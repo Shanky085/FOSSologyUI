@@ -125,7 +125,7 @@ const AdviceLicensesPage = () => {
                     <td className="py-0 px-0 candidate-license-text">
                       <textarea
                         disabled
-                        className="w-100 px-3"
+                        className="form-control w-100 px-3"
                         value={license.text}
                       />
                     </td>

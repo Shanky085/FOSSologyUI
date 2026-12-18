@@ -252,6 +252,13 @@ body {
 /*
 ---break---
 */
+@layer components {
+  input.form-control:not([type="file"]),
+  textarea.form-control {
+    @apply rounded border border-neutral-800;
+  }
+}
+
 @layer base {
   body {
     @apply bg-background text-foreground;
